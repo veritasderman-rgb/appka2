@@ -895,12 +895,9 @@ function generateBattleReport(
   const winPct = Math.max(aWinPct, bWinPct);
   const winUnits = winner === 'Spojenci' ? aUnits : bUnits;
   const loseUnits = winner === 'Spojenci' ? bUnits : aUnits;
-  const winSrc = winner === 'Spojenci' ? unitsA : unitsB;
   const loseSrc = winner === 'Spojenci' ? unitsB : unitsA;
   const winLosses = winner === 'Spojenci' ? aLosses : bLosses;
   const winOriginal = winner === 'Spojenci' ? aOriginal : bOriginal;
-  const loseLosses = winner === 'Spojenci' ? bLosses : aLosses;
-  const loseOriginal = winner === 'Spojenci' ? bOriginal : aOriginal;
 
   // --- Úvod ---
   if (!winner) {
